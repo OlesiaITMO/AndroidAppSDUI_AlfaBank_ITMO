@@ -1,0 +1,28 @@
+[
+  {
+    "type": "Button",
+    "id": "searchButton",
+    "text": "Галерея котов",
+    "action": "openSecondScreen"
+  },
+  {
+    "type": "Button",
+    "id": "popularButton",
+    "text": "Успеваемость",
+    "action": "popular"
+  },
+  {
+    "type": "TextView",
+    "text": ""
+  },
+  {
+    "type": "ImageScrollView",
+    "images": [
+      "https://stihi.ru/pics/2016/07/31/9082.jpg",
+      "https://avatars.mds.yandex.net/i?id=6e9065753e03effa81996de5a8128459_l-11551355-images-thumbs&n=13",
+      "https://sun9-46.userapi.com/s/v1/ig2/D0paktzNJXfULzmNUg89mRUyH4GOWlYDUXNgkGouuwWbp9d1hp8D5heQftTNXWK9PYugbAfgWOrv74JEeBRxHE0c.jpg?quality=95&as=32x16,48x23,72x35,108x53,160x78,240x117,360x175,480x234,540x263,640x311,720x350,1080x526,1200x584&from=bu&u=DNb2u1H6bM1TVnoA8ZRKM7AQXpPJDRJ7Efemtz6FbZA&cs=807x393",
+      "https://i.ytimg.com/vi/a-nR7zBMuts/hq720_2.jpg?sqp=-oaymwEYCNAFENAFSFryq4qpAwoIARUAAIhC0AEB&rs=AOn4CLAT0OoQqCVKyu-AGQ1kg0-BakiTkg"
+    ]
+  }
+
+]

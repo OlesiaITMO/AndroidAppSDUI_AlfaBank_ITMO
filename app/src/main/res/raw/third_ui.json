@@ -1,0 +1,14 @@
+[
+  {
+    "type": "TextView",
+    "text": "Main news for students!"
+  },
+  {
+    "type": "news",
+    "sourceUrl": "https://itmo.ru/?quest_name="
+  },
+  {
+    "type": "image",
+    "picture": "https://avatars.mds.yandex.net/i?id=83820ba6f1ba7ce30f408ba95fcad8a1_l-5682441-images-thumbs&n=13"
+  }
+]
